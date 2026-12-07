@@ -1,4 +1,100 @@
 // Datos ficticios de demostración; no representan convenios oficiales de la UTL.
-const demoUsers=[{id:'u1',name:'Estudiante Demo',email:'estudiante@demo.mx',password:'Demo1234',role:'estudiante',career:'TI e Innovación Digital'},{id:'u2',name:'Empresa Demo',email:'empresa@demo.mx',password:'Demo1234',role:'empresa',career:'Nexo Digital (demo)'},{id:'u3',name:'Administrador Demo',email:'admin@demo.mx',password:'Demo1234',role:'admin',career:''}];
-const demoJobs=[['j1','Desarrollo web','Nexo Digital','TI e Innovación Digital','León, Gto.','Híbrida','Participa en la creación de interfaces web y APIs REST. HTML, CSS y JavaScript.','u2'],['j2','Soporte y redes','Conexión Bajío','TI e Innovación Digital','León, Gto.','Presencial','Apoya al equipo de infraestructura y soporte técnico.','demo'],['j3','Análisis de datos','Datos Norte','TI e Innovación Digital','Silao, Gto.','Híbrida','Elabora reportes, consultas SQL y visualizaciones.','demo'],['j4','Diseño de contenido','Estudio Azul','Diseño Digital','León, Gto.','Remota','Colabora en prototipos y contenido digital.','demo'],['j5','Gestión administrativa','Impulso Bajío','Administración','León, Gto.','Presencial','Organiza expedientes, indicadores y procesos.','demo'],['j6','Automatización de procesos','Nova Industrial','Mecatrónica','Silao, Gto.','Presencial','Apoya en pruebas y documentación de procesos.','demo']].map(([id,title,company,career,location,mode,description,owner])=>({id,title,company,career,location,mode,description,owner,status:'Abierta'}));
-const API_URL='https://www.arbeitnow.com/api/job-board-api';
+const demoUsers = [
+  {
+    id: "u1",
+    name: "Estudiante Demo",
+    email: "estudiante@demo.mx",
+    password: "Demo1234",
+    role: "estudiante",
+    career: "TI e Innovación Digital",
+  },
+  {
+    id: "u2",
+    name: "Empresa Demo",
+    email: "empresa@demo.mx",
+    password: "Demo1234",
+    role: "empresa",
+    career: "Nexo Digital (demo)",
+  },
+  {
+    id: "u3",
+    name: "Administrador Demo",
+    email: "admin@demo.mx",
+    password: "Demo1234",
+    role: "admin",
+    career: "",
+  },
+];
+const demoJobs = [
+  [
+    "j1",
+    "Desarrollo web",
+    "Nexo Digital",
+    "TI e Innovación Digital",
+    "León, Gto.",
+    "Híbrida",
+    "Participa en la creación de interfaces web y APIs REST. HTML, CSS y JavaScript.",
+    "u2",
+  ],
+  [
+    "j2",
+    "Soporte y redes",
+    "Conexión Bajío",
+    "TI e Innovación Digital",
+    "León, Gto.",
+    "Presencial",
+    "Apoya al equipo de infraestructura y soporte técnico.",
+    "demo",
+  ],
+  [
+    "j3",
+    "Análisis de datos",
+    "Datos Norte",
+    "TI e Innovación Digital",
+    "Silao, Gto.",
+    "Híbrida",
+    "Elabora reportes, consultas SQL y visualizaciones.",
+    "demo",
+  ],
+  [
+    "j4",
+    "Diseño de contenido",
+    "Estudio Azul",
+    "Diseño Digital",
+    "León, Gto.",
+    "Remota",
+    "Colabora en prototipos y contenido digital.",
+    "demo",
+  ],
+  [
+    "j5",
+    "Gestión administrativa",
+    "Impulso Bajío",
+    "Administración",
+    "León, Gto.",
+    "Presencial",
+    "Organiza expedientes, indicadores y procesos.",
+    "demo",
+  ],
+  [
+    "j6",
+    "Automatización de procesos",
+    "Nova Industrial",
+    "Mecatrónica",
+    "Silao, Gto.",
+    "Presencial",
+    "Apoya en pruebas y documentación de procesos.",
+    "demo",
+  ],
+].map(([id, title, company, career, location, mode, description, owner]) => ({
+  id,
+  title,
+  company,
+  career,
+  location,
+  mode,
+  description,
+  owner,
+  status: "Abierta",
+}));
+const API_URL = "https://www.arbeitnow.com/api/job-board-api";

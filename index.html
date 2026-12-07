@@ -1,1 +1,97 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="EduConecta, plataforma académica de estadías para estudiantes UTL."><title>Inicio | EduConecta</title><link rel="icon" href="img/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="vendor/bootstrap.min.css"><link rel="stylesheet" href="css/styles.css"></head><body data-page="index"><a href="#main" class="skip">Saltar al contenido</a><header id="header"></header><main id="main"><div class="container" id="notice" aria-live="polite"></div><section class="hero"><div class="container"><div class="row align-items-center g-4"><div class="col-lg-7"><p class="eyebrow">Tu futuro empieza aquí · Comunidad UTL</p><h1>Conecta tu talento<br>con tu futuro.</h1><p class="my-4">Encuentra estadías profesionales, descubre empresas y da el primer paso hacia tu carrera. Una plataforma pensada para estudiantes de la Universidad Tecnológica de León.</p><div class="d-flex gap-2 flex-wrap"><a class="btn btn-light text-primary" href="vacantes.html">Explorar estadías →</a><a class="btn btn-outline-light" href="registro.html">Crear cuenta</a></div></div><div class="col-lg-5"><div class="hero-art"><div class="d-flex justify-content-between align-items-center"><strong>Oportunidades para ti</strong><span class="tag">Estadías</span></div><div class="preview"><span class="square">ND</span><div><strong>Desarrollo web</strong><br><small>León · Híbrida</small></div></div><div class="preview"><span class="square">CB</span><div><strong>Soporte y redes</strong><br><small>León · Presencial</small></div></div><div class="preview"><span class="square">DN</span><div><strong>Análisis de datos</strong><br><small>Silao · Híbrida</small></div></div><small>Ejemplos de vacantes ficticias para el prototipo.</small></div></div></div></div></section><section class="section-pad container"><div class="section-head mb-4"><div><p class="eyebrow mb-2">Explora oportunidades</p><h2 class="fw-bold">Estadías destacadas</h2><p class="muted mb-0">Vacantes de demostración en la región.</p></div><a href="vacantes.html" class="btn btn-outline-primary">Ver todas →</a></div><div class="row g-3" id="featured"></div></section><section class="container pb-5"><div class="panel"><h2 class="fw-bold h4">Un espacio para crecer juntos</h2><div class="row g-4 mt-1"><div class="col-md-4"><span class="tag">01 · Estudiantes</span><h3 class="h5 mt-3">Encuentra tu estadía</h3><p class="muted">Filtra oportunidades y consulta el estado de tus postulaciones.</p></div><div class="col-md-4"><span class="tag">02 · Empresas</span><h3 class="h5 mt-3">Encuentra talento</h3><p class="muted">Publica vacantes y gestiona candidaturas.</p></div><div class="col-md-4"><span class="tag">03 · Administración</span><h3 class="h5 mt-3">Gestiona la plataforma</h3><p class="muted">Supervisa las vacantes y los usuarios del prototipo.</p></div></div></div></section></main><footer id="footer"></footer><div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title h5" id="modalTitle">Detalle</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div><div class="modal-body" id="modalBody"></div><div class="modal-footer" id="modalActions"></div></div></div></div><script src="vendor/bootstrap.bundle.min.js"></script><script src="js/datos.js"></script><script src="js/validaciones.js"></script><script src="js/main.js"></script></body></html>
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="EduConecta, plataforma académica de estadías para estudiantes UTL.">
+    <title>Inicio | EduConecta</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-page="index"><a href="#main" class="skip">Saltar al contenido</a>
+    <header id="header"></header>
+    <main id="main">
+        <div class="container" id="notice" aria-live="polite"></div>
+        <section class="hero">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <p class="eyebrow">Tu futuro empieza aquí · Comunidad UTL</p>
+                        <h1>Conecta tu talento<br>con tu futuro.</h1>
+                        <p class="my-4">Encuentra estadías profesionales, descubre empresas y da el primer paso hacia tu
+                            carrera. Una plataforma pensada para estudiantes de la Universidad Tecnológica de León.</p>
+                        <div class="d-flex gap-2 flex-wrap"><a class="btn btn-light text-primary"
+                                href="vacantes.html">Explorar estadías →</a><a class="btn btn-outline-light"
+                                href="registro.html">Crear cuenta</a></div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="hero-art">
+                            <div class="d-flex justify-content-between align-items-center"><strong>Oportunidades para
+                                    ti</strong><span class="tag">Estadías</span></div>
+                            <div class="preview"><span class="square">ND</span>
+                                <div><strong>Desarrollo web</strong><br><small>León · Híbrida</small></div>
+                            </div>
+                            <div class="preview"><span class="square">CB</span>
+                                <div><strong>Soporte y redes</strong><br><small>León · Presencial</small></div>
+                            </div>
+                            <div class="preview"><span class="square">DN</span>
+                                <div><strong>Análisis de datos</strong><br><small>Silao · Híbrida</small></div>
+                            </div><small>Ejemplos de vacantes ficticias para el prototipo.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-pad container">
+            <div class="section-head mb-4">
+                <div>
+                    <p class="eyebrow mb-2">Explora oportunidades</p>
+                    <h2 class="fw-bold">Estadías destacadas</h2>
+                    <p class="muted mb-0">Vacantes de demostración en la región.</p>
+                </div><a href="vacantes.html" class="btn btn-outline-primary">Ver todas →</a>
+            </div>
+            <div class="row g-3" id="featured"></div>
+        </section>
+        <section class="container pb-5">
+            <div class="panel">
+                <h2 class="fw-bold h4">Un espacio para crecer juntos</h2>
+                <div class="row g-4 mt-1">
+                    <div class="col-md-4"><span class="tag">01 · Estudiantes</span>
+                        <h3 class="h5 mt-3">Encuentra tu estadía</h3>
+                        <p class="muted">Filtra oportunidades y consulta el estado de tus postulaciones.</p>
+                    </div>
+                    <div class="col-md-4"><span class="tag">02 · Empresas</span>
+                        <h3 class="h5 mt-3">Encuentra talento</h3>
+                        <p class="muted">Publica vacantes y gestiona candidaturas.</p>
+                    </div>
+                    <div class="col-md-4"><span class="tag">03 · Administración</span>
+                        <h3 class="h5 mt-3">Gestiona la plataforma</h3>
+                        <p class="muted">Supervisa las vacantes y los usuarios del prototipo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="footer"></footer>
+    <div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="modalTitle">Detalle</h2><button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body" id="modalBody"></div>
+                <div class="modal-footer" id="modalActions"></div>
+            </div>
+        </div>
+    </div>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="js/datos.js"></script>
+    <script src="js/validaciones.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
